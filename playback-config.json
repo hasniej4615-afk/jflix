@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "baseUrl": "https://javtiful.com",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "watchConfigSelector": "#watch-config",
+  "playbackObjectKey": "playback",
+  "endpointKey": "endpoint",
+  "ticketKey": "ticket",
+  "playbackEndpointRegex": "",
+  "playbackTicketRegex": "",
+  "playbackMethod": "POST",
+  "playbackHeaders": {
+    "X-Requested-With": "XMLHttpRequest",
+    "Accept": "application/json"
+  },
+  "renewTicketKey": "renewTicket",
+  "renewEndpointTemplate": "/playback/token={renewTicket}",
+  "embedFallbackTemplate": "{baseUrl}/embed/{videoId}",
+  "sourcesArrayKey": "sources",
+  "sourceSrcKey": "src",
+  "sourceTypeKey": "type",
+  "sourceSizeKey": "size",
+  "sourceFallbackKey": "fallbackSrc",
+  "videoPathMarkers": [
+    "/v/token=",
+    "/playback/token=",
+    "/media/video/",
+    ".mp4",
+    ".m3u8"
+  ],
+  "cdnHosts": [
+    "javtiful",
+    "jav.si"
+  ],
+  "mediaHeaders": {
+    "Referer": "https://javtiful.com/",
+    "Origin": "https://javtiful.com"
+  },
+  "resolveRedirects": true,
+  "videoCssSelectors": [
+    "video source",
+    "video"
+  ],
+  "scriptRegexes": [
+    "https?://[^\\s\"'<>!|]+?\\.(?:m3u8|mp4|ts|mkv|webm|mov|flv)[^\\s\"'<>!|]*"
+  ]
+}
